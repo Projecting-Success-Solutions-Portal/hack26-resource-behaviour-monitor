@@ -1,0 +1,123 @@
+{
+  "event": {
+    "name": "hack26",
+    "slug": "hack26",
+    "repo": "hack26",
+    "topics": [
+      "solution-centre",
+      "hack26",
+      "python",
+      "azure",
+      "power-bi",
+      "github",
+      "hackathon",
+      "innovation",
+      "data",
+      "artificial-intelligence",
+      "prototyping",
+      "collaboration",
+      "challenge1",
+      "large-language-models",
+      "machine-learning",
+      "natural-language-processing",
+      "risk-management",
+      "tacit-knowledge",
+      "heuristics",
+      "project-risk"
+    ],
+    "technologies": [
+      "python",
+      "azure",
+      "power-bi",
+      "github",
+      "large-language-models",
+      "machine-learning",
+      "natural-language-processing",
+      "streamlit",
+      "reportlab",
+      "pandas",
+      "microsoft-excel",
+      "dataverse",
+      "power-apps",
+      "power-automate",
+      "copilot-studio",
+      "jupyter",
+      "google-gemini",
+      "openpyxl",
+      "fuzzywuzzy",
+      "json",
+      "microsoft-copilot",
+      "office-365",
+      "project-scheduling-tools",
+      "microsoft-office",
+      "primavera-p6",
+      "document-analysis",
+      "knowledge-bases",
+      "search",
+      "pdfplumber",
+      "sentence-transformers"
+    ]
+  },
+  "visibility": {
+    "event_repo": "public",
+    "team_repos": "public"
+  },
+  "repos": [
+    {
+      "type": "team",
+      "challenge_name": "Risky Resource Routines: Pinpointing Patterns for Preventing Poor Practices",
+      "challenge_description": "This challenge, presented by Thales, focuses on improving project delivery by exposing and addressing poor resource planning and scheduling behaviours. Teams are invited to design behavioural analytics dashboards or tools that reveal hidden patterns in forecasting accuracy, resource over\u2011 and under\u2011utilisation, and reliance on generic placeholders, turning planning data into insight that drives better decisions and sustainable behaviour change.",
+      "challenge_slug": "challenge5",
+      "team_name": "Resource Behaviour Monitor",
+      "team_slug": "a",
+      "name": "hack26-resource-behaviour-monitor",
+      "child_repo_path": "submissions/hack26-challenge5-a",
+      "url": "https://github.com/Projecting-Success-Solutions-Portal/hack26-resource-behaviour-monitor.git",
+      "description": "The team proposed a comprehensive behavioural analytics dashboard to expose hidden patterns in project scheduling and resourcing that undermine delivery confidence. Using defined schedule and resource integrity metrics, the solution highlights chronic under\u2011 and over\u2011utilisation, forecast inaccuracy, ignored dependencies, and reliance on generic resources to prompt earlier intervention and better planning behaviour.",
+      "key_outcomes": "Earlier identification of unrealistic schedules and resource risks; improved forecast accuracy through visibility of slippage and volatility trends; reduced burnout and waste by highlighting chronic overloads and underloads; stronger management focus on systemic planning behaviours.",
+      "important_files": [
+        {
+          "path": "Challenge 5 Ideas.docx",
+          "purpose": "Defines proposed behavioural metrics and dashboard concepts for schedule and resource health analysis."
+        },
+        {
+          "path": "Fake Dataset 26.05 Data Dictionary.docx",
+          "purpose": "Documents the synthetic dataset structure used to simulate scheduling and resourcing behaviours."
+        },
+        {
+          "path": "Supplementary Information Challenge 5.docx",
+          "purpose": "Provides extended behavioural indicators and future directions for a project health and behaviour monitor."
+        }
+      ],
+      "required_fields": {
+        "summary": "A behavioural analytics dashboard to reveal poor planning and resourcing practices.",
+        "problem": "Systemic forecasting and resource planning issues remain hidden until they impact delivery.",
+        "approach": "Analyse schedule and resource data to surface trends in slippage, utilisation, volatility, and planning integrity.",
+        "deliverables": "Dashboard concept, defined behavioural metrics, and supporting synthetic dataset and data dictionary."
+      },
+      "thumbnail_path": "Copilot_20251020_221230.png",
+      "topics": [
+        "solution-centre",
+        "hack26",
+        "challenge5",
+        "power-bi",
+        "data-visualisation",
+        "analytics",
+        "enterprise-data-platforms",
+        "resource-management",
+        "schedule-forecasting",
+        "behavioural-analytics",
+        "project-controls",
+        "data-quality",
+        "analytics-dashboards"
+      ],
+      "technologies": [
+        "power-bi",
+        "data-visualisation",
+        "analytics",
+        "enterprise-data-platforms"
+      ],
+      "members": []
+    }
+  ]
+}
